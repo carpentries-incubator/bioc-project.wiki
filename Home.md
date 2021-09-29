@@ -4,7 +4,7 @@ Brainstorm lesson points, and organise them thematically, to facilitate the desi
 
 ### Introduction to Bioconductor
 
-See [this episode](https://carpentries-incubator.github.io/bioc-project/02-introduction-to-bioconductor/index.html).
+See the episode [Introduction to Bioconductor](https://carpentries-incubator.github.io/bioc-project/02-introduction-to-bioconductor/index.html).
 
 - [x] Brief history of the Bioconductor project (e.g., timeline of milestones)
 - [x] Core publications of the Bioconductor project (i.e., core infrastructure, not research papers simply using Bioconductor packages)
@@ -22,7 +22,7 @@ See [this episode](https://carpentries-incubator.github.io/bioc-project/02-intro
 
 ### Installing Bioconductor
 
-See [this episode](https://carpentries-incubator.github.io/bioc-project/03-installing-bioconductor/index.html).
+See the episode [Installing Bioconductor](https://carpentries-incubator.github.io/bioc-project/03-installing-bioconductor/index.html).
 
 - [x] BiocManager
 - [x] Bioconductor releases and their relationship to R versions
@@ -31,7 +31,7 @@ See [this episode](https://carpentries-incubator.github.io/bioc-project/03-insta
 
 ### Getting help
 
-See [this episode](https://carpentries-incubator.github.io/bioc-project/04-getting-help/index.html).
+See the episode [Getting help](https://carpentries-incubator.github.io/bioc-project/04-getting-help/index.html).
 
 - [ ] Vignettes
 - [ ] Man pages
@@ -43,7 +43,7 @@ See [this episode](https://carpentries-incubator.github.io/bioc-project/04-getti
 
 ### Working with biological strings
 
-See [this episode](https://carpentries-incubator.github.io/bioc-project/05-biostrings/index.html).
+See the episode [Biostrings](https://carpentries-incubator.github.io/bioc-project/05-biostrings/index.html).
 
 - [x] Install the `Biostrings` package.
 - [x] Motivation for representing biological strings as S4 objects
