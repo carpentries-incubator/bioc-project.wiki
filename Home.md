@@ -17,7 +17,7 @@ See the episode [Introduction to Bioconductor](https://carpentries-incubator.git
 - [x] Education: Conferences, workshops, and courses
 - [x] Communication: support website, Slack workspace, developers mailing list, 
 - [x] Governance: Scientific, Technical, and Community Advisory Boards (i.e., SAB, TAB, and CAB)
-- [ ] Code of Conduct (CoC) Committee
+- [x] Code of Conduct (CoC) Committee
 
 ### Installing Bioconductor
 
