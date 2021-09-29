@@ -9,14 +9,13 @@ See the episode [Introduction to Bioconductor](https://carpentries-incubator.git
 - [x] Brief history of the Bioconductor project (e.g., timeline of milestones)
 - [x] Core publications of the Bioconductor project (i.e., core infrastructure, not research papers simply using Bioconductor packages)
 - [x] Relationship to the CRAN repository
-- [x] Interoperability
 - [x] Release cycle
-- [x] Package versioning
-- [x] Package classification and biocViews
-- [x] Main website
-- [x] Support website
+- [x] Types of packages
+- [x] The (main) Bioconductor website
+- [x] Package classification using biocViews
+- [x] Interoperability of Bioconductor packages
 - [x] Education: Conferences, workshops, and courses
-- [x] Communication: developers mailing list, Slack
+- [x] Communication: support website, Slack workspace, developers mailing list, 
 - [x] Governance: Scientific, Technical, and Community Advisory Boards (i.e., SAB, TAB, and CAB)
 - [ ] Code of Conduct (CoC) Committee
 
@@ -24,22 +23,36 @@ See the episode [Introduction to Bioconductor](https://carpentries-incubator.git
 
 See the episode [Installing Bioconductor](https://carpentries-incubator.github.io/bioc-project/03-installing-bioconductor/index.html).
 
-- [x] BiocManager
+- [x] Installing the `BiocManager` package
 - [x] Bioconductor releases and their relationship to R versions
+- [x] Versioning of Bioconductor packages
+- [x] The release and devel branches of the Bioconductor repository
+- [x] Installing Bioconductor packages
 - [x] Checking for package updates
 - [x] Updating Bioconductor packages
+- [x] Finding packages using biocViews
 
 ### Getting help
 
 See the episode [Getting help](https://carpentries-incubator.github.io/bioc-project/04-getting-help/index.html).
 
+#### Using the local documentation installed with packages
+
 - [ ] Vignettes
 - [ ] Man pages
+
+#### Using online documentation
+
 - [ ] Package landing pages
-- [ ] The Bioconductor support site
 - [ ] The Bioconductor website
 - [ ] Educational materials from courses and workshops
 - [ ] Workflow packages and vignettes
+
+#### Asking for help
+
+- [ ] The Bioconductor support site
+- [ ] Issues on source code repositories (e.g., GitHub)
+- [ ] Why you should not email package developers directly
 
 ### Working with biological strings
 
@@ -56,4 +69,3 @@ See the episode [Biostrings](https://carpentries-incubator.github.io/bioc-projec
 No episode yet.
 
 - [ ] The `basilisk` package
-
