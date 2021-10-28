@@ -24,7 +24,7 @@ Topics:
 - [x] Code of Conduct (CoC) Committee
 - [x] Overview of packages in an analytical workflow
 
-Exercises:
+Challenges:
 
 - [x] Find information on the Bioconductor main website
 - [ ] Explore software packages using biocViews on the Bioconductor main website
@@ -35,6 +35,8 @@ Exercises:
 
 See the episode [Installing Bioconductor](https://carpentries-incubator.github.io/bioc-project/03-installing-bioconductor/index.html).
 
+Topics:
+
 - [x] Installing the `BiocManager` package
 - [x] Bioconductor releases and their relationship to R versions
 - [x] Versioning of Bioconductor packages
@@ -43,6 +45,10 @@ See the episode [Installing Bioconductor](https://carpentries-incubator.github.i
 - [x] Checking for package updates
 - [x] Updating Bioconductor packages
 - [x] Finding packages using biocViews
+
+Challenges:
+
+- [ ] TODO
 
 ### Getting help
 
