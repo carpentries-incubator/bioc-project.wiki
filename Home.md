@@ -78,7 +78,7 @@ Challenges:
 
 ### The S4 class system and Bioconductor common classes
 
-_This section does not have a dedicated episode yet. It may be too technical to appear in this lesson as is._
+No episode yet.
 
 Topics:
 
