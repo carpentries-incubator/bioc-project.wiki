@@ -8,14 +8,14 @@ See the episode [Introduction to Bioconductor](https://carpentries-incubator.git
 
 Topics:
 
-- [ ] Mission statement and objectives
+- [x] Mission statement and objectives
 - [x] Brief history of the Bioconductor project (e.g., timeline of milestones)
 - [x] Core publications of the Bioconductor project (i.e., core infrastructure, not research papers simply using Bioconductor packages)
 - [x] Relationship to the CRAN repository
 - [x] Release cycle
 - [x] Types of packages
 - [x] The Bioconductor main website
-- [ ] The Bioconductor support website
+- [x] The Bioconductor support website
 - [x] Package classification using biocViews
 - [x] Interoperability of Bioconductor packages
 - [x] Education: Conferences, workshops, courses, (online) books, YouTube channel
