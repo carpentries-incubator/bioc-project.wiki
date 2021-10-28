@@ -48,7 +48,7 @@ Topics:
 
 Challenges:
 
-- [ ] TODO
+- [ ] Install BiocManager from CRAN
 
 ### Getting help
 
@@ -72,15 +72,48 @@ See the episode [Getting help](https://carpentries-incubator.github.io/bioc-proj
 - [ ] Issues on source code repositories (e.g., GitHub)
 - [ ] Why you should not email package developers directly
 
+Challenges:
+
+- [ ] TODO
+
+### The S4 class system and Bioconductor common classes
+
+_This section does not have a dedicated episode yet. It may be too technical to appear in this lesson as is._
+
+Topics:
+
+- [ ] Common data structures: `DNAStringSet`, `GRanges`, `GAlignments`, `SummarizedExperiment`, `TxDb`
+- [ ] Bioconductor Core Team
+- [ ] Less redundancy
+- [ ] More interoperability
+- [ ] Stability: slow and thoughtful development
+- [ ] Part of the review for new packages
+- [ ] Classes and basic functionality implemented separately from data processing methods
+- [ ] S4 is a formal definition of class slots and types
+- [ ] S4 implements inheritance and validity checks
+
+Challenges:
+
+- [ ] TODO
+
 ### Working with biological strings
 
 See the episode [Biostrings](https://carpentries-incubator.github.io/bioc-project/05-biostrings/index.html).
 
-- [x] Install the `Biostrings` package.
+Topics:
+
 - [x] Motivation for representing biological strings as S4 objects
 - [x] Representing a single DNA string
 - [x] Importing a collection of DNA strings from a file
 - [x] Examples of methods available to process biological strings
+
+Challenges
+
+- [ ] Install the `Biostrings` package.
+- [ ] Inspect the `DNA_ALPHABET` built-in object.
+- [ ] Import a small set of DNA sequences from a FASTA file; inspect the class of the object.
+- [ ] Use the `letterFrequency()` function. Compare with regular character string inputs.
+- [ ] List the package vignettes and examine their contents.
 
 ### Bioconductor and Python
 
