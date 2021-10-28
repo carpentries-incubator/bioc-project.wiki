@@ -1,4 +1,4 @@
-## Lesson points
+## Lesson plan
 
 Brainstorm lesson points, and organise them thematically, to facilitate the design of episodes.
 
@@ -6,18 +6,30 @@ Brainstorm lesson points, and organise them thematically, to facilitate the desi
 
 See the episode [Introduction to Bioconductor](https://carpentries-incubator.github.io/bioc-project/02-introduction-to-bioconductor/index.html).
 
+Topics:
+
+- [ ] Mission statement and objectives
 - [x] Brief history of the Bioconductor project (e.g., timeline of milestones)
 - [x] Core publications of the Bioconductor project (i.e., core infrastructure, not research papers simply using Bioconductor packages)
 - [x] Relationship to the CRAN repository
 - [x] Release cycle
 - [x] Types of packages
-- [x] The (main) Bioconductor website
+- [x] The Bioconductor main website
+- [ ] The Bioconductor support website
 - [x] Package classification using biocViews
 - [x] Interoperability of Bioconductor packages
-- [x] Education: Conferences, workshops, and courses
-- [x] Communication: support website, Slack workspace, developers mailing list, 
+- [x] Education: Conferences, workshops, courses, (online) books, YouTube channel
+- [x] Communication: support website, Slack workspace, developers mailing list
 - [x] Governance: Scientific, Technical, and Community Advisory Boards (i.e., SAB, TAB, and CAB)
 - [x] Code of Conduct (CoC) Committee
+- [x] Overview of packages in an analytical workflow
+
+Exercises:
+
+- [x] Find information on the Bioconductor main website
+- [ ] Explore software packages using biocViews on the Bioconductor main website
+- [ ] Explore annotation packages using biocViews on the Bioconductor main website
+- [ ] Explore workflow packages using biocViews on the Bioconductor main website
 
 ### Installing Bioconductor
 
@@ -38,13 +50,13 @@ See the episode [Getting help](https://carpentries-incubator.github.io/bioc-proj
 
 #### Using the local documentation installed with packages
 
+- [ ] Man pages (description, arguments, examples)
 - [ ] Vignettes
-- [ ] Man pages
 
 #### Using online documentation
 
 - [ ] Package landing pages
-- [ ] The Bioconductor website
+- [ ] The Bioconductor main website
 - [ ] Educational materials from courses and workshops
 - [ ] Workflow packages and vignettes
 
