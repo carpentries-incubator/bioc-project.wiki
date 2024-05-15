@@ -1,0 +1,3 @@
+- Open the project in RStudio.
+- `renv::activate(profile = "lesson-requirements")`
+- `sandpaper::build_lesson()`
